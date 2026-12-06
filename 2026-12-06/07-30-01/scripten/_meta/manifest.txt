@@ -1,0 +1,5 @@
+db=scripten
+date=2026-12-06
+time=07-30-01
+size=6.3M
+tables=131
